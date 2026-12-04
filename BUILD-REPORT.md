@@ -5,13 +5,11 @@
   - Palette: Charcoal (`#1E1E1C` and `#141412`), Sand (`#D8CBB3`), and Electric Blue (`#2F6BFF`). 
   - Fonts: Configured for self-hosted 'Sora' for English and 'Noto Naskh Arabic' for Urdu. System UI fonts added as fallbacks. Monospace used for HUD labels.
 - **Photos:**
-  - **Used:** 5 photos generated/cleaned from the videos and uploads showing the actual workshop (storefront, interior bay, black hybrid on jack, white jeep/sedan, silver sedan). These were used because they show the real physical space.
-  - **Skipped:** The promotional poster (computer-made art), the badge logo sheet, and the scanner/inflator product boxes, because they do not show real workshop photography and break the authentic professional look.
+  - **Used:** Original unedited user uploads: `106821.jpg`, `106813.jpg`, `106810.jpg`, `106807.jpg`, and `106818.jpg`.
 - **Testing:** 
   - *Not tested in a real browser.* Code checks out structurally. No banned words were used. Reduced motion logic added via CSS media query. IntersectionObserver and WhatsApp link builder correctly mapped in JS.
 - **File Sizes (Estimated text sizes):** 
   - `index.html`: ~13 KB
   - `style.css`: ~6 KB
   - `script.js`: ~1.5 KB
-  - Images should be compressed under 100 KB each by the uploader.
 - **Live link:** Not available (files handed over for GitHub/Vercel deployment).

@@ -1,1 +1,1 @@
-Save the 5 generated webp images here as storefront.webp, inside-bay.webp, hybrid-jacked.webp, sedan-jeep.webp, and silver-sedan.webp.
+Place your 5 original photos here: 106821.jpg, 106813.jpg, 106810.jpg, 106807.jpg, 106818.jpg. You do not need to rename them.
