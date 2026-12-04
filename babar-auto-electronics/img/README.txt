@@ -1,0 +1,1 @@
+Save the 5 generated webp images here as storefront.webp, inside-bay.webp, hybrid-jacked.webp, sedan-jeep.webp, and silver-sedan.webp.
